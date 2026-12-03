@@ -1269,3 +1269,6 @@ form div.sujet .left {
 #zone_fiche #txt_niveau {
     translate: 10px 0 !important;
 }
+
+/* Avatars vidéo : le calque conserve la géométrie de l’image native. */
+.horny-avatar-floating > video.horny-avatar-video { object-fit: cover; pointer-events: none; border-radius: inherit; }
